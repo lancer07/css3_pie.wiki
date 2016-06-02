@@ -8,9 +8,7 @@
     
 如果超过50%了，则需要用到第二个绿色的div，也是顺时针旋转一下，是绿色遮灰色的底。
 
-有兴趣的同学可以fork一下下面的地址。
-
-> github传送门：http://lancer07.github.io/css3_pie/
+有兴趣的同学可以fork一下。
 
 效果 如图所示
 ![饼图](https://segmentfault.com/img/bVxLFF)
